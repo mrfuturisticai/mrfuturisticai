@@ -1,6 +1,8 @@
-<!-- CINEMATIC PROFILE SKIN | Mr Futuristic AI -->
+<!-- CINEMATIC PROFILE | MR FUTURISTIC AI -->
 
 <div align="center">
+
+<img src="https://mrfuturisticai.vercel.app/cinematic-hero.jpg" width="100%" alt="Dubai skyline at twilight, with a developer working above the city" />
 
 # RIYASUDEEN SHAHABUDEEN
 ### MR FUTURISTIC AI
@@ -13,6 +15,7 @@ Dubai, UAE · Building practical AI applications, intelligent automation, CRM to
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-C58B5B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riyasudeen--profile)
 [![GitHub](https://img.shields.io/badge/GITHUB-Projects-24212B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrfuturisticai)
 [![Email](https://img.shields.io/badge/EMAIL-Contact-BB765D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrfuturisticai@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-C58B5B?style=for-the-badge&logo=vercel&logoColor=white)](https://mrfuturisticai.vercel.app)
 
 </div>
 
@@ -30,21 +33,30 @@ I build practical software at the intersection of AI, automation, and business o
 | **AI-Powered Web Apps** | Interfaces backed by APIs, databases, and AI services |
 | **Voice & Conversational Systems** | Speech-enabled assistants and natural-language interfaces |
 
-## SELECTED WORK
+## FEATURED PROJECT REPOSITORIES
 
-### Agentic CRM & Sales Intelligence
+### [ZARA Sales Agent](https://github.com/mrfuturisticai/zara-sales-agent)
+AI lead intelligence for business discovery: find, qualify, enrich, and organize prospects for CRM workflows.
+
+**Stack:** Python · n8n · CRM · AI Agents
+
+### [OMNICORE Agents](https://github.com/mrfuturisticai/omnicore-agents)
+A central command workspace concept for coordinating AI agents, workflows, and business operations.
+
+**Stack:** React · TypeScript · FastAPI · Agent workflows
+
+### [Futuristic Command Centre](https://github.com/mrfuturisticai/futuristic-command-centre)
+A command-centre project exploring a unified interface for AI-powered operations.
+
+### [Minha AI](#)
+A child-friendly learning and safety companion concept focused on guided, age-appropriate interactions.
+
+### [Agentic CRM & Sales Intelligence](#)
 AI-assisted CRM workflows for prospect discovery, natural-language search, customer intelligence, and sales pipeline support.
 
-### RAG Knowledge Assistant
-A knowledge assistant that retrieves relevant context from documents and vector memory to support grounded responses.
+> Repository links above point to public project repositories. Concepts without a public repository are identified separately rather than presented as shipped products.
 
-### AI Voice Assistant
-A voice-first assistant concept combining conversational AI, speech interfaces, and approved tool execution.
-
-### AI Lead Intelligence
-A business discovery workflow designed to find, qualify, enrich, and organize prospect information for CRM workflows.
-
-> Project status, implementation details, demos, and source code are documented individually. Prototypes, active development, and completed work are distinguished rather than presenting everything as production software.
+[**Explore all public repositories →**](https://github.com/mrfuturisticai?tab=repositories)
 
 ## THE TOOLKIT
 
@@ -85,6 +97,7 @@ Open to **full-time UAE opportunities** and **AI automation collaborations**.
 - **LinkedIn:** [Riyasudeen Shahabudeen](https://www.linkedin.com/in/riyasudeen--profile)
 - **GitHub:** [@mrfuturisticai](https://github.com/mrfuturisticai)
 - **Email:** [mrfuturisticai@gmail.com](mailto:mrfuturisticai@gmail.com)
+- **Portfolio:** [mrfuturisticai.vercel.app](https://mrfuturisticai.vercel.app)
 
 ---
 
