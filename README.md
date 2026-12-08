@@ -1,33 +1,36 @@
-# Riyasudeen Shahabudeen
+<!-- CINEMATIC PROFILE SKIN | Mr Futuristic AI -->
 
-### AI Automation Developer · Applied AI · Agentic Systems
+<div align="center">
 
-**Abu Dhabi, UAE** · Building practical AI systems for business workflows.
+# RIYASUDEEN SHAHABUDEEN
+### MR FUTURISTIC AI
+**AI Automation Developer · Applied AI · Agentic Systems**
 
-I build AI-powered applications, intelligent automation, CRM tools, and agentic workflows that connect modern AI capabilities with real business problems. My background combines hands-on development with 6+ years of B2B commercial experience in the UAE.
+*I turn messy business workflows into AI systems that do useful work.*
+
+Dubai, UAE · Building practical AI applications, intelligent automation, CRM tools, and agentic workflows.
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-C58B5B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riyasudeen--profile)
+[![GitHub](https://img.shields.io/badge/GITHUB-Projects-24212B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrfuturisticai)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-BB765D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrfuturisticai@gmail.com)
+
+</div>
 
 ---
 
-## What I Build
+## THE WORK
 
-- **AI Agents & LLM Applications** — tool calling, agent workflows, orchestration, and human-in-the-loop controls
-- **RAG & Knowledge Systems** — retrieval-augmented generation, embeddings, vector search, and persistent knowledge
-- **Business Automation** — workflow orchestration, CRM integrations, lead qualification, and process automation
-- **AI-Powered Web Apps** — practical interfaces backed by APIs, databases, and AI services
-- **Voice & Conversational Systems** — speech-enabled assistants and natural-language interfaces
+I build practical software at the intersection of AI, automation, and business operations. My background combines hands-on development with 6+ years of B2B commercial experience in the UAE.
 
-## Tech Stack
-
-| Area | Tools |
+| Focus | What that means |
 |---|---|
-| AI & Orchestration | LangGraph, LLM APIs, Prompt Engineering, Tool Calling |
-| Backend | Python, FastAPI, Node.js, REST APIs |
-| Frontend | React, TypeScript, JavaScript, Vite |
-| Retrieval & Memory | ChromaDB, Vector Search, Embeddings, RAG |
-| Automation & CRM | n8n, CRM workflows, WhatsApp Business API |
-| Development & Deployment | Git, Docker, VPS, Linux, Vercel, Netlify |
+| **AI Agents & LLM Apps** | Tool calling, agent workflows, orchestration, human-in-the-loop controls |
+| **RAG & Knowledge Systems** | Retrieval-augmented generation, embeddings, vector search, grounded answers |
+| **Business Automation** | Workflow orchestration, CRM integrations, lead qualification, process automation |
+| **AI-Powered Web Apps** | Interfaces backed by APIs, databases, and AI services |
+| **Voice & Conversational Systems** | Speech-enabled assistants and natural-language interfaces |
 
-## Selected Work
+## SELECTED WORK
 
 ### Agentic CRM & Sales Intelligence
 AI-assisted CRM workflows for prospect discovery, natural-language search, customer intelligence, and sales pipeline support.
@@ -41,28 +44,54 @@ A voice-first assistant concept combining conversational AI, speech interfaces, 
 ### AI Lead Intelligence
 A business discovery workflow designed to find, qualify, enrich, and organize prospect information for CRM workflows.
 
-> Project status, implementation details, demos, and source code are documented individually. I distinguish prototypes, active development, and completed work rather than presenting everything as production software.
+> Project status, implementation details, demos, and source code are documented individually. Prototypes, active development, and completed work are distinguished rather than presenting everything as production software.
 
----
+## THE TOOLKIT
 
-## Background
+**AI & Orchestration**  
+LangGraph · LLM APIs · Prompt Engineering · Tool Calling
+
+**Backend & APIs**  
+Python · FastAPI · Node.js · REST APIs
+
+**Frontend**  
+React · TypeScript · JavaScript · Vite
+
+**Retrieval & Memory**  
+ChromaDB · Vector Search · Embeddings · RAG
+
+**Automation & CRM**  
+n8n · CRM Workflows · WhatsApp Business API
+
+**Development & Deployment**  
+Git · Docker · VPS · Linux · Vercel · Netlify
+
+## BACKGROUND
 
 - **Business:** 6+ years in B2B sales and customer-facing commercial work in the UAE
 - **Education:** Bachelor of Commerce, Accounting & Finance — SRM University, Chennai
 - **Focus:** Applied AI, automation, CRM systems, and practical software development
 
-## Currently Learning
+## CURRENTLY EXPLORING
 
 - Agentic system design and evaluation
 - TypeScript and production-quality application development
 - AI application deployment, observability, and reliability
 
-## Connect
+## LET'S CONNECT
 
-- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/)
-- **Portfolio:** [Portfolio website — coming soon](#)
+Open to **full-time UAE opportunities** and **AI automation collaborations**.
+
+- **LinkedIn:** [Riyasudeen Shahabudeen](https://www.linkedin.com/in/riyasudeen--profile)
+- **GitHub:** [@mrfuturisticai](https://github.com/mrfuturisticai)
 - **Email:** [mrfuturisticai@gmail.com](mailto:mrfuturisticai@gmail.com)
 
 ---
 
-*Building useful systems. Learning in public. Focused on practical AI.*
+<div align="center">
+
+**BUILD USEFUL THINGS. MAKE THEM WORK.**
+
+<sub>MR FUTURISTIC AI · Dubai, UAE</sub>
+
+</div>
